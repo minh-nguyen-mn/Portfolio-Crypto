@@ -25,14 +25,16 @@ The system demonstrates exceptional stability and risk-adjusted returns across a
 | :--- | :--- |
 | **Train** | 3.1322 |
 | **Validation** | 2.2714 |
-| **Test (OOS)** | 0.9085 |
-| **Full Sample** | 2.7270 |
+| **Train & Validation** | 2.9654 |
+| **Test** | 0.9085 |
+| **Full** | 2.7270 |
 
 ### 📉 Drawdown Analysis
 | Split | Max DD | Mean DD | Final DD |
 | :--- | :--- | :--- | :--- |
 | **Train** | -4.51% | -0.80% | -3.05% |
 | **Validation** | -4.51% | -1.83% | -1.74% |
+| **Train & Validation** | -4.51% | -0.98% | -1.74% |
 | **Test** | -5.83% | -2.40% | -4.04% |
 | **Full** | -5.83% | -1.19% | -4.04% |
 
